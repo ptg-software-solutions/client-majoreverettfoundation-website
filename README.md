@@ -1,2 +1,3 @@
-# client-majoreverettfoundation-website
-Website for Major Everett Foundation - NFL player benefits, healthcare, and pension information
+# client-majoreverettfoundation-website-bolt-draft
+
+[![Open in Bolt](https://bolt.new/static/open-in-bolt.svg)](https://bolt.new/~/sb1-2cpaev8b)
